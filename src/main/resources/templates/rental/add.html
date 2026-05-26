@@ -37,17 +37,17 @@
                     <div class="mb30">
                         <label class="input_title" for="expectedRentalOn">貸出予定日<span
                                 class="text-red asterisk">＊</span></label>
-                        <input type="date" id="expectedRentalOn" class="form_input" name="expectedRentalOn"
-                            th:value="${#dates.format(rentalManageDto.expectedRentalOn, ('yyyy-MM-dd'))}"
-                            placeholder="貸出予定日を入力" >
+                        <input type="date" id="expectedRentalOn" class="form_input"
+                            th:field="*{expectedRentalOn}"
+                           placeholder="貸出予定日を入力">
                         <div class="error_msg" th:if="${#fields.hasErrors('expectedRentalOn')}"
                             th:errors="*{expectedRentalOn}"></div>
                     </div>
                     <div class="mb30">
                         <label class="input_title" for="expectedReturnOn">返却予定日<span
                                 class="text-red asterisk">＊</span></label>
-                        <input type="date" id="expectedReturnOn" class="form_input" name="expectedReturnOn"
-                            th:value="${#dates.format(rentalManageDto.expectedReturnOn, ('yyyy-MM-dd'))}"
+                        <input type="date" id="expectedReturnOn" class="form_input"
+                             th:field="*{expectedReturnOn}"
                             placeholder="返却予定日を入力" >
                         <div class="error_msg" th:if="${#fields.hasErrors('expectedReturnOn')}"
                             th:errors="*{expectedReturnOn}"></div>

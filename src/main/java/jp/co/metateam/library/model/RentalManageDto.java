@@ -22,10 +22,10 @@ public class RentalManageDto {
     private Integer status;
 
     @NotNull(message = "貸出予定日は必須です。")
-    @DateTimeFormat(pattern = "yyyy-MM-dd")
+    @DateTimeFormat(pattern = "yyyy/MM/dd")
     private LocalDate expectedRentalOn;
 
     @NotNull(message = "返却予定日は必須です。")
-    @DateTimeFormat(pattern = "yyyy-MM-dd")
+    @DateTimeFormat(pattern = "yyyy/MM/dd")
     private LocalDate expectedReturnOn;
 }
